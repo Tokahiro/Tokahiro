@@ -8,9 +8,11 @@ At work I've spent more than 10 years on production software, as an engineer, ar
 
 **[Mujina](https://github.com/Tokahiro/mujina)** boots a Windows 11 handheld straight into Steam Big Picture. To do that it poses as a "gaming home app", like the shapeshifter from Japanese folklore it is named after.
 
-**Kidō** goes further: a home app of its own, with your games from Steam, GOG, Epic and the Xbox app in one library. [Plugins](https://github.com/Tokahiro/kidou-plugins) in a WebAssembly sandbox can add more stores and cover art. There is no release yet, and only the plugins are public.
+**Kidō** goes further: a home app of its own, with your games from Steam, GOG, Epic and the Xbox app in one library. Its [plugins](https://github.com/Tokahiro/kidou-plugins) add cover art and facts about your games from inside a WebAssembly sandbox. There is no release yet, and only the plugins are public.
 
 **[urakata](https://github.com/Tokahiro/urakata)** turns your other displays off while you stream with Steam Remote Play and brings them back afterwards, even after a crash. The name is Japanese for the backstage crew of a theater.
+
+**Hinagata**, Japanese for "template", is a starting point for a new [web app](https://github.com/Tokahiro/hinagata-web) or [desktop program](https://github.com/Tokahiro/hinagata-desktop). Both have a Rust core and a Solid 2 front end, and a check keeps the core independent of the database and the UI.
 
 ## Stack
 
@@ -20,4 +22,4 @@ At work I've spent more than 10 years on production software, as an engineer, ar
 
 ## AI use
 
-Of course I use AI, like every other tool that helps me develop. Autocomplete, refactoring tools and linters have helped with coding for a long time, and to me, coding agents are the next step. I also ask AI to help me debug (sorry, Stack Overflow), to name things (I hate naming things), and to write commits and docs. The long version is in the [Mujina README](https://github.com/Tokahiro/mujina#ai-use).
+Of course I use AI, like every other tool that helps me develop. To me, coding agents are the next step after autocomplete, refactoring tools and linters. [How I use AI](https://github.com/Tokahiro/Tokahiro/blob/main/AI.md) has the details, and my [plugins for Claude Code](https://github.com/Tokahiro/claude-plugin) are public too.
